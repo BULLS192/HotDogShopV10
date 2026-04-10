@@ -1,0 +1,8 @@
+Clean Rebuild Package (V10)
+
+Upload all files in this folder to your GitHub repository root, replacing existing files.
+Then hard refresh your live site (Ctrl + Shift + R).
+
+Included direct integration:
+- hotfix-v10.js is already referenced from index.html
+- No manual patching needed
